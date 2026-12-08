@@ -154,8 +154,7 @@ flowchart TD
 6. Daftar Kontributor
 
 No.| Nama Lengkap| NIM| Akun GitHub| Peran
-1| Nama Anggota 1| NIM 1| @username1| Project Maintainer
-2| Nama Anggota 2| NIM 2| @username2| Dokumentasi Penggunaan
-3| Nama Anggota 3| NIM 3| @username3| Dokumentasi Teknis
+1| JUDIKA IKHSAN PRATAMA| 260211060008| @junkai-tech| Project Maintainer
+2| ADITYA GANDURA| 260211060016| @AdityaGandura| Dokumentasi Penggunaan
+3| JEHANRO HIZKIA MALIANGKAY| 260211060028| @jehanromaliangkay-commits| Dokumentasi Teknis
 
-Catatan: Ganti nama, NIM, dan username GitHub sesuai identitas masing-masing anggota.
